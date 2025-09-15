@@ -223,7 +223,7 @@ function startTypewriter() {
     const messageContent = document.querySelector('.message-content');
     if (!messageContent) return;
     
-    const fullMessage = `Hello,
+    const fullMessage = `,
 
 Hai Sayang Happy Birthday Yaaa Maaf Ga Bisa Ngasih Banyak Banyakkk Yaaa, Belom Bisa Ngasih Yang Terbaik Semoga Di Umur Kamu Yang Sudah 17 Tahuun Ini Lebih Baik dari Sebelomnyaaa I LOVE YOU Semoga
 Apa Yang Dimau Selalu Tersampaikan, Diberikan Kesabaran dan Ketabahan Yaa, Wish You All The Best, Nurut Sama Orang Tua Ga Boleh Ngelawan,Anjay Keren Juga Yaa Kita Bisa Sampe Sekarang Stelah Semua Masalh Yang Kita 
